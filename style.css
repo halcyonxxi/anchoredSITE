@@ -1,0 +1,61 @@
+header, nav, main, footer {
+    font-family: 'Arial', sans-serif;
+}
+    header div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+header div img {
+    max-width: 70%;
+    height: auto;
+}
+.leftnav {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    margin-left: 20px;
+}
+.leftnav a {
+    font-size: 18px;
+    margin: 10px;
+    color:#282d6a;
+    text-decoration: none;
+}
+.rightnav {
+    display: flex;
+    justify-content: right;
+    align-items: right;
+    margin-right: 20px;
+}
+.rightnav a {
+    font-size: 18px;
+    margin: 10px;
+    color:#404fa0;
+    text-decoration: none;
+}
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body {
+    background-color: #e9d3b5;
+    max-width: 1600px;
+    margin: 10 auto;
+}
+header, nav, main, footer {
+    max-width: 1200px;
+}
+.apparel img {
+    display: flex;
+    align-items: left; 
+    margin: 5%;
+}
+.apparel {
+    background-image: url('images/sea.jpg');
+    background-size: cover;
+    border-radius: 20px;
+    height: 300px;
+}
